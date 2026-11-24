@@ -201,6 +201,18 @@ const routes = [
   },
 ];
 
+// Served by Cloudflare Pages (as dist/404.html, with a real 404 status) for any
+// URL that matches no file. Without it Pages treats the site as a single-page
+// app and answers every made-up URL with the homepage and a 200.
+// Never listed in the sitemap or sent to IndexNow.
+const notFoundRoute = {
+  path: '/404',
+  title: 'Page Not Found',
+  description: 'That page does not exist. Find roof cleaning, gutter cleaning, pricing and service areas from the Seattle ProWash homepage.',
+  noindex: true,
+};
+const pages = [...routes, notFoundRoute];
+
 function generateHead(route) {
   const fullTitle = route.path === '/'
     ? 'Expert Roof & Gutter Cleaning in Seattle | Seattle ProWash'
@@ -211,9 +223,9 @@ function generateHead(route) {
   return `
     <title>${fullTitle}</title>
     <meta name="description" content="${route.description}" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="author" content="Seattle ProWash" />
-    <link rel="canonical" href="${canonicalUrl}" />
+    <meta name="robots" content="${route.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}" />
+    <meta name="author" content="Seattle ProWash" />${route.noindex ? '' : `
+    <link rel="canonical" href="${canonicalUrl}" />`}
 
     <!-- Geographic Meta Tags -->
     <meta name="geo.region" content="US-WA" />
@@ -225,7 +237,7 @@ function generateHead(route) {
     <meta property="og:title" content="${fullTitle}" />
     <meta property="og:description" content="${route.description}" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:url" content="${route.noindex ? BASE_URL : canonicalUrl}" />
     <meta property="og:image" content="${ogImage}" />
     <meta property="og:site_name" content="Seattle ProWash" />
     <meta property="og:locale" content="en_US" />
@@ -336,7 +348,7 @@ async function snapshotWithBrowser(browser, port) {
   let ok = 0;
   const failed = [];
 
-  for (const route of routes) {
+  for (const route of pages) {
     const outFile = route.path === '/'
       ? join(DIST, 'index.html')
       : join(DIST, `${route.path}.html`);
@@ -394,7 +406,7 @@ async function snapshotWithBrowser(browser, port) {
     }
   }
 
-  console.log(`✓ Snapshotted rendered DOM for ${ok}/${routes.length} routes`);
+  console.log(`✓ Snapshotted rendered DOM for ${ok}/${pages.length} routes`);
   if (failed.length) {
     console.warn(`⚠ Snapshot failed for ${failed.length} route(s) — those remain meta-only:\n  ${failed.join('\n  ')}`);
   }
@@ -411,7 +423,7 @@ function prerender() {
   const template = readFileSync(templatePath, 'utf-8');
   let count = 0;
 
-  for (const route of routes) {
+  for (const route of pages) {
     const headContent = generateHead(route);
 
     // Replace the existing <title> and meta description in the template

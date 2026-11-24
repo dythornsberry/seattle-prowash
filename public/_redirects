@@ -3,6 +3,7 @@
 
 # Legacy/alias slugs -> canonical pages (server-side 301s so crawlers and old
 # backlinks pass value; mirrors the <Navigate> routes in src/App.tsx)
+/contact /#contact 301
 /services/roof-cleaning /roof-cleaning 301
 /services/gutter-cleaning /gutter-cleaning 301
 /services/pressure-washing /pressure-washing 301
