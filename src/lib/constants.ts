@@ -4,7 +4,7 @@
 export const PHONE = {
   display: "206-752-6690",
   digits: "2067526690",
-  tel: "tel:12067526690",
+  tel: "tel:+12067526690",
 } as const;
 
 export const TRUST_METRICS = {

@@ -46,7 +46,7 @@ const Header = () => {
           {navigation.map((item) => <Link key={item.href} to={item.href} className="py-3 hover:text-brand-navy">{item.name}</Link>)}
         </nav>
         <div className="flex items-center gap-3 sm:gap-5">
-          <a href="tel:12067526690" onClick={call} className="hidden items-center gap-2 text-sm font-semibold text-brand-navy sm:flex"><Phone className="h-4 w-4" aria-hidden="true" />206-752-6690</a>
+          <a href="tel:+12067526690" onClick={call} className="hidden items-center gap-2 text-sm font-semibold text-brand-navy sm:flex"><Phone className="h-4 w-4" aria-hidden="true" />206-752-6690</a>
           <Button variant="cta-orange" onClick={navigateToContact} className="h-11 px-4">Get a Quote <ArrowRight className="hidden sm:block" aria-hidden="true" /></Button>
           <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
             <SheetTrigger asChild><Button variant="outline" size="icon" className="h-11 w-11 shrink-0 border-border xl:hidden" aria-label="Open menu"><Menu aria-hidden="true" /></Button></SheetTrigger>
@@ -56,7 +56,7 @@ const Header = () => {
                 {[{ name: "Home", href: "/" }, ...navigation].map((item) => <Link key={item.href} to={item.href} onClick={() => setIsMenuOpen(false)} className="block border-b py-3 font-semibold">{item.name}</Link>)}
                 <p className="pt-5 pb-2 text-sm text-muted-foreground">Services</p>
                 {services.map((service) => <Link key={service.href} to={service.href} onClick={() => setIsMenuOpen(false)} className="block py-2 text-sm">{service.name}</Link>)}
-                <a href="tel:12067526690" onClick={call} className="flex items-center gap-2 pt-6 font-semibold text-brand-navy"><Phone className="h-4 w-4" />206-752-6690</a>
+                <a href="tel:+12067526690" onClick={call} className="flex items-center gap-2 pt-6 font-semibold text-brand-navy"><Phone className="h-4 w-4" />206-752-6690</a>
               </nav>
             </SheetContent>
           </Sheet>

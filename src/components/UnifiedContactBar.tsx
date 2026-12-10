@@ -7,7 +7,7 @@ const UnifiedContactBar = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   const handleCall = () => {
-    window.location.href = 'tel:12067526690';
+    window.location.href = 'tel:+12067526690';
   };
 
   const handleText = () => {

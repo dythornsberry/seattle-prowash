@@ -22,7 +22,7 @@ const MobileBottomBar = () => {
         phone_number: '2067526690'
       });
     }
-    window.location.href = 'tel:12067526690';
+    window.location.href = 'tel:+12067526690';
   };
 
   const handleQuote = () => {

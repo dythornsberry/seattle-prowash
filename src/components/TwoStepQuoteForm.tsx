@@ -285,7 +285,7 @@ const TwoStepQuoteForm = () => {
         <div>
           <h2 className="text-3xl text-foreground md:text-4xl">Get a Quote</h2>
           <p className="mt-4 max-w-sm text-muted-foreground">Tell us what needs cleaning. Dylan will call or text about your quote.</p>
-          <a href="tel:12067526690" className="mt-5 inline-flex min-h-11 items-center gap-2 font-semibold text-brand-navy"><Phone className="h-4 w-4" aria-hidden="true" />206-752-6690</a>
+          <a href="tel:+12067526690" className="mt-5 inline-flex min-h-11 items-center gap-2 font-semibold text-brand-navy"><Phone className="h-4 w-4" aria-hidden="true" />206-752-6690</a>
           <figure className="quote-review mt-7 hidden max-w-sm border-t pt-6">
             <blockquote className="text-sm text-muted-foreground">&ldquo;My experience with them was smooth from booking to appointment. Dylan's team kept me updated throughout the process with before and after photos.&rdquo;</blockquote>
             <figcaption className="mt-3 text-sm font-semibold">Kimani G., roof &amp; gutter cleaning</figcaption>
