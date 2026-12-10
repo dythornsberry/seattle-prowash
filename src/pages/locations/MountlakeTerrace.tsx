@@ -54,7 +54,7 @@ const MountlakeTerrace = () => {
     },
     {
       question: "How often should I clean my roof in Mountlake Terrace?",
-      answer: "Due to the Pacific Northwest's wet climate, we recommend professional roof cleaning every 1-2 years to prevent moss, algae, and lichen buildup that can damage your roof and shorten its lifespan."
+      answer: "Due to the Pacific Northwest's wet climate, we recommend professional roof cleaning every 2-4 years to prevent moss, algae, and lichen buildup that can damage your roof and shorten its lifespan."
     },
     {
       question: "Do you offer gutter guards installation?",

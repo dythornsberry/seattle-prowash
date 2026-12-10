@@ -138,7 +138,7 @@ const RoofCleaningCostSeattle = () => {
 
                   <h2>Why Cleaning Beats Waiting</h2>
                   <p>
-                    A new asphalt roof in the Seattle area costs $15,000–$25,000 or more. Moss shortens a roof's life by holding water against the shingles, lifting their edges, and letting rot start underneath. Cleaning every couple of years costs a small fraction of replacement and can add years to your roof's usable life. It's some of the cheapest insurance a homeowner can buy.
+                    A new asphalt roof in the Seattle area costs $10,000 to $30,000. Moss shortens a roof's life by holding water against the shingles, lifting their edges, and letting rot start underneath. Cleaning every couple of years costs a small fraction of replacement and can add years to your roof's usable life. It's some of the cheapest insurance a homeowner can buy.
                   </p>
                 </div>
 

@@ -54,7 +54,7 @@ const Lynnwood = () => {
     },
     {
       question: "How often should Lynnwood homes get roof cleaning?",
-      answer: "Due to Lynnwood's wet climate and tree coverage, we recommend professional roof cleaning every 1-2 years to prevent moss and algae buildup that can damage your roof."
+      answer: "Due to Lynnwood's wet climate and tree coverage, we recommend professional roof cleaning every 2-4 years to prevent moss and algae buildup that can damage your roof."
     },
     {
       question: "What's your response time in Lynnwood?",
