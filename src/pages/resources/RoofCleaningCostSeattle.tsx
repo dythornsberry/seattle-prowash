@@ -37,7 +37,7 @@ const RoofCleaningCostSeattle = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="What Roof Cleaning Costs in Seattle (2026 Guide)"
-        description="Real 2026 roof cleaning prices from a Seattle-area contractor. Roof cleaning starts at $850 with gutter cleaning included. Complete gutter cleaning starts at $350. See what drives your price."
+        description="Real 2026 roof cleaning prices from a Seattle-area contractor. Roof cleaning starts at $850 with gutter cleaning included. Complete gutter cleaning starts at $300. See what drives your price."
         url="https://www.seattleprowash.com/resources/roof-cleaning-cost-seattle"
       />
       <Header />
@@ -86,7 +86,7 @@ const RoofCleaningCostSeattle = () => {
                 <div className="prose prose-lg max-w-none">
                   <h2>The Short Answer</h2>
                   <p>
-                    Our roof cleaning starts at <strong>$850</strong>, including moss removal, treatment, and gutter cleaning. Complete gutter cleaning on its own starts at <strong>$350</strong>. Your final quote depends on roof material, size, buildup, and access; large or heavily moss-covered roofs can cost $1,500 or more.
+                    Our roof cleaning starts at <strong>$850</strong>, including moss removal, treatment, and gutter cleaning. Complete gutter cleaning on its own starts at <strong>$300</strong>. Your final quote depends on roof material, size, buildup, and access; large or heavily moss-covered roofs can cost $1,500 or more.
                   </p>
                   <p>
                     Those are our actual prices, not national averages pulled from a lead-generation site. National cost guides often quote $300 roof cleanings that simply don't exist here. Seattle's steep pitches, two-story homes, and heavy moss make our market different.

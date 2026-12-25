@@ -45,7 +45,7 @@ const Pricing = () => {
     <>
       <SEOHead
         title="Roof & Complete Gutter Cleaning Prices"
-        description="Roof and gutter cleaning packages: standard roof cleaning typically $850-$1,200; heavy moss removal typically $1,200-$2,000. Gutter-only cleaning starts at $350."
+        description="Roof and gutter cleaning packages: standard roof cleaning typically $850-$1,200; heavy moss removal typically $1,200-$2,000. Gutter-only cleaning starts at $300."
       />
       <Header />
       <main className="pt-24 md:pt-32">
@@ -110,7 +110,7 @@ const Pricing = () => {
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <img src={gutterImg} alt="Gutter cleaning before and after" className="w-full aspect-[16/9] object-cover rounded-lg" loading="lazy" />
               <div className="space-y-4">
-                <p className="text-3xl font-bold text-brand-blue">Starting at $350</p>
+                <p className="text-3xl font-bold text-brand-blue">Starting at $300</p>
                 <p className="text-muted-foreground">Roof blow-off, gutter cleanout, downspout flushing, and cleanup.</p>
                 <p className="text-sm text-muted-foreground">Moss removal and treatment are not included. Price depends on home size, buildup, and access.</p>
                 <Button variant="cta-orange" onClick={navigateToContact}>Get a Quote</Button>

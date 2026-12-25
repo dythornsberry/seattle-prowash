@@ -13,7 +13,7 @@ import { supabase } from "@/integrations/supabase/client";
 
 const serviceOptions = [
   { value: "Roof cleaning (moss removal & treatment)", label: "Roof & Gutter Cleaning Combo", detail: "Moss removal & treatment, gutters, downspouts & cleanup. From $850.", primary: true },
-  { value: "Gutter cleaning (includes roof blow-off)", label: "Complete Gutter Cleaning", detail: "Roof blow-off, gutters, downspouts & cleanup. From $350.", primary: true },
+  { value: "Gutter cleaning (includes roof blow-off)", label: "Complete Gutter Cleaning", detail: "Roof blow-off, gutters, downspouts & cleanup. From $300.", primary: true },
   { value: "House washing (soft wash)", label: "House Soft Washing", detail: "Siding, trim & soffits.", primary: false },
   { value: "Pressure washing", label: "Pressure Washing", detail: "Concrete driveways, patios & walkways.", primary: false },
   { value: "Deck cleaning", label: "Deck Cleaning", detail: "Wood & composite decks.", primary: false },

@@ -40,7 +40,7 @@ const Services = () => {
       icon: Home,
       image: gutterImg,
       href: "/gutter-cleaning",
-      price: "Starting at $350",
+      price: "Starting at $300",
       description: "Roof blow-off, gutter cleanout, downspout flushing, and cleanup. Does not include deep roof cleaning, moss removal, or moss treatment.",
       includes: [
         "Hand removal of all debris",

@@ -33,7 +33,7 @@ try {
       }
       if (!['/gallery', '/pressure-washing', '/window-cleaning'].includes(path)) {
         assert.match(body, /\$850/, path);
-        assert.match(body, /\$350/, path);
+        assert.match(body, /\$300/, path);
       }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
       assert.equal(overflow, false, `Horizontal overflow: ${path} at ${width}px`);

@@ -250,7 +250,7 @@ const RoofCleaning = () => {
                     <CardDescription>Full clean with complimentary roof blow-off</CardDescription>
                   </CardHeader>
                   <CardContent className="space-y-4">
-                    <p className="text-3xl font-bold text-brand-navy">Starting at $350</p>
+                    <p className="text-3xl font-bold text-brand-navy">Starting at $300</p>
                     <p className="text-muted-foreground">
                       Gutters cleared, downspouts flushed, and roof debris blown off.
                     </p>

@@ -26,7 +26,7 @@ const services = [
     alt: "Gutters before and after debris removal",
     description: "Roof debris blow-off, gutter cleanout, and downspout flushing.",
     inclusions: ["Debris cleanup included", "Moss removal & treatment are in the roof combo"],
-    price: "Starting at $350",
+    price: "Starting at $300",
     detail: "Debris cleanup included",
   },
 ];
