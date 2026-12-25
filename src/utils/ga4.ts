@@ -9,7 +9,11 @@ if (gaId && typeof window !== 'undefined' && !['localhost', '127.0.0.1'].include
     document.head.appendChild(script);
 
     window.dataLayer = window.dataLayer || [];
-    function gtag(...args: unknown[]) { window.dataLayer.push(args); }
+    // Google's script only acts on real `arguments` objects. It ignores plain arrays.
+    const gtag: typeof window.gtag = function () {
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer.push(arguments);
+    };
     gtag('js', new Date());
     gtag('config', gaId);
     window.gtag = gtag;
